@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>अमित डिजिटल जन सेवा केंद्र - बबराला</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0a3d62; 
+            --accent: #f39c12; 
+            --bg: #eff3f6;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', Arial, sans-serif; }
+        body { background: var(--bg); color: #2c3e50; }
+
+        /* News Ticker */
+        .news-ticker {
+            background: #e74c3c; color: white; padding: 8px;
+            font-weight: bold; overflow: hidden;
+        }
+
+        header {
+            background: white; padding: 15px 5%;
+            display: flex; justify-content: space-between; align-items: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            position: sticky; top: 0; z-index: 1000;
+        }
+
+        .hero {
+            height: 500px;
+            background: linear-gradient(rgba(10, 61, 98, 0.8), rgba(10, 61, 98, 0.8)), 
+                        url('https://img.freepik.com/free-photo/indian-man-customer-support-operator-working-office_231208-2785.jpg?size=1024&ext=jpg');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center;
+            text-align: center; color: white;
+        }
+
+        /* Work Showcase Section (Critical Thinking: Trust Building) */
+        .work-showcase {
+            padding: 50px 5%; background: white;
+        }
+        .showcase-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;
+        }
+        .work-card {
+            border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            background: #fff;
+        }
+        .work-card img { width: 100%; height: 200px; object-fit: cover; }
+        .work-card-content { padding: 15px; text-align: center; }
+
+        /* Services */
+        .services { padding: 50px 5%; }
+        .service-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px;
+        }
+        .card {
+            background: white; padding: 20px; border-radius: 12px; text-align: center;
+            border: 1px solid #ddd; transition: 0.3s;
+        }
+        .card:hover { border-color: var(--accent); background: #fffdf9; }
+        .card i { font-size: 35px; color: var(--accent); margin-bottom: 10px; }
+
+        /* Contact Section */
+        .contact-area {
+            background: var(--primary); color: white; padding: 50px 5%;
+            border-radius: 50px 50px 0 0; margin-top: 50px;
+        }
+
+        .whatsapp-btn {
+            position: fixed; bottom: 20px; right: 20px;
+            background: #25d366; color: white; width: 65px; height: 65px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            font-size: 35px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); z-index: 1000;
+        }
+
+        @keyframes scroll { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+        .scroll-text { display: inline-block; animation: scroll 15s linear infinite; white-space: nowrap; }
+    </style>
+</head>
+<body>
+
+    <div class="news-ticker">
+        <div class="scroll-text">
+            नया अपडेट: उत्तर प्रदेश पुलिस भर्ती एडमिट कार्ड जारी | स्कॉलरशिप फॉर्म भरने की अंतिम तिथि नजदीक | आयुष्मान कार्ड फ्री में बनवाएं 
+        </div>
+    </div>
+
+    <header>
+        <div style="font-size: 22px; font-weight: 800; color: var(--primary);">AMIT <span style="color:var(--accent)">DIGITAL</span></div>
+        <div style="text-align: right;">
+            <div style="font-weight: bold;">अमित - 7617668638</div>
+            <small>बबराला, संभल</small>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1 style="font-size: 3rem;">डिजिटल सेवाएं, अब आपके द्वार</h1>
+            <p style="font-size: 1.2rem; margin-top: 10px;">विश्वसनीय और तेज़ ऑनलाइन सेवा केंद्र</p>
+            <a href="https://wa.me/917617668638" style="background:var(--accent); color:white; padding: 15px 30px; text-decoration:none; border-radius:30px; display:inline-block; margin-top:20px; font-weight:bold;">सेवा का लाभ उठाएं</a>
+        </div>
+    </section>
+
+    <!-- Work Showcase Section (Extra Photos Added Here) -->
+    <section class="work-showcase">
+        <h2 style="text-align:center; margin-bottom:30px;">हमारा कार्य और ग्राहक सेवा</h2>
+        <div class="showcase-grid">
+            <div class="work-card">
+                <img src="https://img.freepik.com/free-photo/people-paying-with-nfc-technology-store_23-2148793755.jpg" alt="Banking">
+                <div class="work-card-content">
+                    <h4>बैंकिंग सेवा</h4>
+                    <p>ग्राहक आधार से सुरक्षित पैसा निकालते हुए</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://img.freepik.com/free-photo/side-view-man-working-laptop_23-2148430841.jpg" alt="Online Form">
+                <div class="work-card-content">
+                    <h4>फॉर्म फिलिंग</h4>
+                    <p>सरकारी भर्ती के ऑनलाइन फॉर्म भरे जा रहे हैं</p>
+                </div>
+            </div>
+            <div class="work-card">
+                <img src="https://img.freepik.com/free-photo/woman-holding-id-card_23-2149233816.jpg" alt="Card Printing">
+                <div class="work-card-content">
+                    <h4>कार्ड प्रिंटिंग</h4>
+                    <p>आयुष्मान और पैन कार्ड की लाइव प्रिंटिंग</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2 style="text-align: center; margin-bottom: 30px;">मुख्य सेवाएं</h2>
+        <div class="service-grid">
+            <div class="card"><i class="fas fa-university"></i><h4>नकद निकासी</h4></div>
+            <div class="card"><i class="fas fa-graduation-cap"></i><h4>छात्रवृत्ति</h4></div>
+            <div class="card"><i class="fas fa-file-invoice"></i><h4>पेंशन फॉर्म</h4></div>
+            <div class="card"><i class="fas fa-passport"></i><h4>पासपोर्ट</h4></div>
+            <div class="card"><i class="fas fa-mobile-alt"></i><h4>रिचार्ज</h4></div>
+            <div class="card"><i class="fas fa-lightbulb"></i><h4>बिजली बिल</h4></div>
+        </div>
+    </section>
+
+    <section class="contact-area">
+        <div style="max-width: 800px; margin: auto; text-align: center;">
+            <h2>संपर्क सूत्र</h2>
+            <p style="margin: 20px 0; font-size: 1.1rem;">
+                <i class="fas fa-store"></i> <strong>जितेन्द्र किराना स्टोर</strong><br>
+                बघऊ की मढ़ैयां, बबराला, संभल (UP)
+            </p>
+            <div style="background: rgba(255,255,255,0.1); padding: 20px; border-radius: 15px;">
+                <h3>संचालक: अमित</h3>
+                <h2 style="color: var(--accent); margin: 10px 0;">7617668638</h2>
+                <p>समय: सुबह 8:00 से शाम 8:00 बजे तक</p>
+            </div>
+        </div>
+    </section>
+
+    <a href="https://wa.me/917617668638" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <footer style="text-align: center; padding: 20px; font-size: 0.9rem; color: #666;">
+        Developed for Amit Digital Jan Seva Kendra - Babrala
+    </footer>
+
+</body>
+</html>
